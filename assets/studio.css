@@ -120,7 +120,7 @@
 #hd.s{background:#211b24f2;box-shadow:0 6px 28px #100b151f;backdrop-filter:blur(18px)}
 #hd .nav{height:96px;gap:30px}
 #hd .honeycomb-brand{display:flex;align-items:center;gap:22px;flex-shrink:0;text-decoration:none}
-#hd .honeycomb-brand img{height:auto;width:140px;object-fit:contain;border-radius:0}
+#hd .honeycomb-brand img{height:auto;width:200px;object-fit:contain;border-radius:0}
 #hd .brand-product{border-left:1px solid #ffffff35;padding-left:21px;font:600 9px/1.65 'Manrope',Arial,sans-serif;letter-spacing:.14em;color:#d2cbd5}
 #hd .brand-product strong{font-weight:700;color:#eeece6}
 #hd .nav ul{align-items:center;gap:24px;font:600 12px/1.5 'Manrope',Arial,sans-serif;letter-spacing:.015em}
