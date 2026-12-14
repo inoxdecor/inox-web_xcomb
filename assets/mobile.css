@@ -2,10 +2,10 @@
 @media(max-width:767px){
  html{scroll-padding-top:84px}
  #hd .nav{height:72px}
- #hd .honeycomb-brand img{height:auto;width:100px}
+ #hd .honeycomb-brand img{width:144px;height:50px}
  #hd .mb{min-height:44px}
- #hd.o ul{top:72px;max-height:calc(100svh - 72px);overflow-y:auto}
- #hd.s{background:#211b24fa;backdrop-filter:none;box-shadow:none}
+ #hd.o ul{top:calc(72px + env(safe-area-inset-top,0px));max-height:calc(100svh - 72px - env(safe-area-inset-top,0px));overflow-y:auto}
+ #hd.s{background:#f8f1e7;backdrop-filter:none;box-shadow:0 3px 18px #211b2412}
  .hero{min-height:0;height:auto;padding-bottom:54px}
  .hero .w{padding:116px 0 0}
  .hero h1{margin:20px 0 24px;font-size:clamp(38px,10vw,66px)}

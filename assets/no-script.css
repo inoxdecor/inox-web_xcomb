@@ -1,5 +1,5 @@
 /* Keep section navigation usable and out of the content when JavaScript is off. */
-#hd{position:relative;background:#211b24}
+#hd{position:relative;background:#f8f1e7}
 #hd .nav{height:auto;min-height:96px;flex-wrap:wrap;padding-block:16px}
 #hd .mb{display:none}
 #hd #nv{display:flex;position:static;flex-flow:row wrap;gap:12px 20px}

@@ -115,29 +115,29 @@
 #built .w>p:not(.tag),
 #enquire .cg>div>p:not(.tag):not(.consultation-label),
 #part-context{font-family:'Montaga',Georgia,serif!important;font-weight:400!important}
-/* Honeycomb header with the transparent main-site INOX logo. */
-#hd{background:linear-gradient(180deg,#211b24c9,#211b2422);border-bottom:1px solid #ffffff24;transition:background .4s,box-shadow .4s}
-#hd.s{background:#211b24f2;box-shadow:0 6px 28px #100b151f;backdrop-filter:blur(18px)}
-#hd .nav{height:96px;gap:30px}
-#hd .honeycomb-brand{display:flex;align-items:center;gap:22px;flex-shrink:0;text-decoration:none}
-#hd .honeycomb-brand img{height:auto;width:200px;object-fit:contain;border-radius:0}
-#hd .brand-product{border-left:1px solid #ffffff35;padding-left:21px;font:600 9px/1.65 'Manrope',Arial,sans-serif;letter-spacing:.14em;color:#d2cbd5}
-#hd .brand-product strong{font-weight:700;color:#eeece6}
-#hd .nav ul{align-items:center;gap:24px;font:600 12px/1.5 'Manrope',Arial,sans-serif;letter-spacing:.015em}
-#hd #nv>li>a:not(.btn){position:relative;padding:12px 0;text-decoration:none;color:#eeece6;transition:color .25s}
-#hd #nv>li>a:not(.btn)::after{content:'';position:absolute;bottom:3px;left:0;right:0;height:1px;background:#ed2939;transform:scaleX(0);transform-origin:left;transition:transform .3s}
-#hd #nv>li>a:not(.btn):hover,#hd #nv>li>a:not(.btn):focus-visible{color:#fff}
+/* Warm ivory and brushed bronze frame the plum architectural hero. */
+#hd{background:linear-gradient(110deg,#fbf7ef 0%,#f0e5d5 58%,#e4cfb4 100%);border-bottom:1px solid #b5a18a;box-shadow:0 3px 24px #17121b12;transition:background .3s,box-shadow .3s}
+#hd.s{background:#f8f1e7f7;box-shadow:0 6px 28px #211b241a;backdrop-filter:blur(18px)}
+#hd .nav{height:96px;gap:24px;color:#352b34}
+#hd .honeycomb-brand{display:flex;align-items:center;gap:20px;flex-shrink:0;text-decoration:none}
+#hd .honeycomb-brand img{width:200px;height:68px;object-fit:cover;object-position:center 54%;border-radius:0}
+#hd .brand-product{border-left:1px solid #9d826a66;padding-left:20px;font:500 9px/1.8 'Manrope',Arial,sans-serif;letter-spacing:.15em;color:#726052}
+#hd .brand-product strong{font-weight:700;color:#352b34}
+#hd .nav ul{align-items:center;gap:22px;font:600 12px/1.5 'Manrope',Arial,sans-serif;letter-spacing:.015em}
+#hd #nv>li>a:not(.btn){position:relative;padding:12px 0;text-decoration:none;color:#453a42;transition:color .25s}
+#hd #nv>li>a:not(.btn)::after{content:'';position:absolute;bottom:3px;left:0;right:0;height:1px;background:#977249;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+#hd #nv>li>a:not(.btn):hover,#hd #nv>li>a:not(.btn):focus-visible{color:#7a5835}
 #hd #nv>li>a:not(.btn):hover::after,#hd #nv>li>a:not(.btn):focus-visible::after{transform:scaleX(1)}
-#hd .nav .header-consult{padding:15px 19px!important;background:#eeece6;border-color:#eeece6;color:#30242e;font-size:11px;font-weight:700;letter-spacing:.01em}
-#hd .header-consult span{margin-left:18px}
-#hd .nav .header-consult:hover{background:#ed2939;border-color:#ed2939;color:#fff}
-#hd .mb{font-weight:600;letter-spacing:.02em;align-items:center;gap:15px;border:1px solid #ffffff35;padding:11px 14px}
+#hd .nav .header-consult{padding:15px 19px!important;background:#352b34;border-color:#352b34;color:#faf7f0;font-size:11px;font-weight:600;letter-spacing:.01em;box-shadow:inset 0 1px #ffffff15}
+#hd .header-consult span{margin-left:16px;color:#dcc4a0}
+#hd .nav .header-consult:hover{background:#54404c;border-color:#54404c;color:#fff}
+#hd .mb{font-weight:600;letter-spacing:.02em;align-items:center;gap:12px;border:1px solid #a28c7766;padding:11px 14px;color:#352b34;background:#ffffff30}
+#hd :focus-visible{outline:2px solid #80603e;outline-offset:5px}
 .menu-lines{display:block;position:relative;width:17px;height:10px;border-top:1px solid currentColor;border-bottom:1px solid currentColor;transition:transform .3s}
 #hd.o .menu-lines{transform:rotate(-45deg)}
-@media(max-width:1100px){#hd .nav ul{gap:17px;font-size:11px}#hd .brand-product{display:none}#hd .nav{gap:20px}}
-@media(max-width:860px){#hd .nav{height:82px}#hd .honeycomb-brand{gap:15px}#hd .honeycomb-brand img{height:auto;width:110px}#hd .brand-product{display:block;padding-left:15px;font-size:7px}#hd .mb{display:flex}#hd.o{background:#211b24}#hd.o ul{top:82px;padding:25px 20px 30px;background:#211b24;border-top:1px solid #ffffff20;gap:12px;font-size:14px;box-shadow:0 20px 30px #100b1533}#hd.o #nv>li>a{display:inline-block}#hd.o .header-consult{margin-top:10px}}
+@media(max-width:1200px){#hd .nav ul{gap:16px;font-size:11px}#hd .brand-product{display:none}#hd .nav{gap:18px}}
+@media(max-width:860px){#hd .nav{height:82px}#hd .honeycomb-brand{gap:16px}#hd .honeycomb-brand img{width:156px;height:54px}#hd .brand-product{display:block;padding-left:16px;font-size:7px}#hd .mb{display:flex}#hd.o{background:#f8f1e7}#hd.o ul{top:calc(82px + env(safe-area-inset-top,0px));padding:24px 28px 30px;background:linear-gradient(120deg,#fbf7ef,#eee0cd);border-top:1px solid #b5a18a66;gap:12px;font-size:14px;box-shadow:0 20px 30px #211b241a}#hd.o #nv>li>a{display:inline-block}#hd.o .header-consult{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){#hd,#hd *{transition:none!important}}
-
 
 /* A compact closing statement with a clear text hierarchy. */
 #built {
@@ -192,3 +192,29 @@
 /* Keep the original compositions without perpetual decorative animation. */
 .product-orbit,.mesh,.dark{animation:none}
 .btn:disabled{opacity:.55;cursor:not-allowed}
+
+/* The logo stays on ivory; navigation settles into the hero's plum tones. */
+@media(min-width:861px){
+ #hd,#hd.s{background:linear-gradient(105deg,#fbf7ef 0%,#efe2cf 22%,#c6ad96 33%,#92756e 41%,#59434e 51%,#392c38 70%,#251f29 100%)}
+ #hd #nv>li>a:not(.btn){color:#faf7f0}
+ #hd #nv>li>a:not(.btn):hover,#hd #nv>li>a:not(.btn):focus-visible{color:#e9cfaa}
+ #hd #nv>li>a:not(.btn)::after{background:#d3b48b}
+ #hd .nav .header-consult{background:#f4e8d5;border-color:#e2c9a3;color:#352b34;box-shadow:none}
+ #hd .header-consult span{color:#80603e}
+ #hd .nav .header-consult:hover{background:#e2ceb0;border-color:#e2ceb0;color:#352b34}
+ #hd #nv :focus-visible{outline-color:#e9cfaa}
+}
+@media(min-width:861px) and (max-width:1200px){
+ #hd,#hd.s{background:linear-gradient(105deg,#fbf7ef 0%,#efe2cf 19%,#ab8e7f 25%,#614953 32%,#392c38 42%,#251f29 100%)}
+}
+/* An ivory signature panel keeps the original dark lettering readable. */
+footer .footer-brand{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;background:linear-gradient(120deg,#fbf7ef,#f0e3ce 65%,#dec5a1);border:1px solid #c3aa87;border-radius:2px}
+footer .footer-brand img{width:200px;height:68px;object-fit:cover;object-position:center 54%;border-radius:0}
+footer .footer-brand:focus-visible{outline-color:#e9cfaa;outline-offset:6px}
+@media(max-width:767px){footer .footer-brand img{width:180px;height:62px}}
+
+/* Quiet bronze lighting connects the closing signature to the header. */
+footer{background:radial-gradient(ellipse at 0% 0%,#5c414a55,transparent 65%),linear-gradient(115deg,#30242f,#211b25 75%);border-top-color:#b49a7455}
+footer .footer-brand{box-shadow:0 8px 28px #100b151a;border-color:#cfb58e}
+footer small{border-top-color:#c5a77d33;color:#c4b6c2}
+footer a:not(.footer-brand):hover{color:#ead0a8}
