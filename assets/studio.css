@@ -115,12 +115,12 @@
 #built .w>p:not(.tag),
 #enquire .cg>div>p:not(.tag):not(.consultation-label),
 #part-context{font-family:'Montaga',Georgia,serif!important;font-weight:400!important}
-/* Honeycomb header with the original main-site INOX logo. */
+/* Honeycomb header with the transparent main-site INOX logo. */
 #hd{background:linear-gradient(180deg,#211b24c9,#211b2422);border-bottom:1px solid #ffffff24;transition:background .4s,box-shadow .4s}
 #hd.s{background:#211b24f2;box-shadow:0 6px 28px #100b151f;backdrop-filter:blur(18px)}
 #hd .nav{height:96px;gap:30px}
 #hd .honeycomb-brand{display:flex;align-items:center;gap:22px;flex-shrink:0;text-decoration:none}
-#hd .honeycomb-brand img{height:66px;width:auto;object-fit:contain;border-radius:0}
+#hd .honeycomb-brand img{height:auto;width:140px;object-fit:contain;border-radius:0}
 #hd .brand-product{border-left:1px solid #ffffff35;padding-left:21px;font:600 9px/1.65 'Manrope',Arial,sans-serif;letter-spacing:.14em;color:#d2cbd5}
 #hd .brand-product strong{font-weight:700;color:#eeece6}
 #hd .nav ul{align-items:center;gap:24px;font:600 12px/1.5 'Manrope',Arial,sans-serif;letter-spacing:.015em}
@@ -135,7 +135,7 @@
 .menu-lines{display:block;position:relative;width:17px;height:10px;border-top:1px solid currentColor;border-bottom:1px solid currentColor;transition:transform .3s}
 #hd.o .menu-lines{transform:rotate(-45deg)}
 @media(max-width:1100px){#hd .nav ul{gap:17px;font-size:11px}#hd .brand-product{display:none}#hd .nav{gap:20px}}
-@media(max-width:860px){#hd .nav{height:82px}#hd .honeycomb-brand{gap:15px}#hd .honeycomb-brand img{height:56px}#hd .brand-product{display:block;padding-left:15px;font-size:7px}#hd .mb{display:flex}#hd.o{background:#211b24}#hd.o ul{top:82px;padding:25px 20px 30px;background:#211b24;border-top:1px solid #ffffff20;gap:12px;font-size:14px;box-shadow:0 20px 30px #100b1533}#hd.o #nv>li>a{display:inline-block}#hd.o .header-consult{margin-top:10px}}
+@media(max-width:860px){#hd .nav{height:82px}#hd .honeycomb-brand{gap:15px}#hd .honeycomb-brand img{height:auto;width:110px}#hd .brand-product{display:block;padding-left:15px;font-size:7px}#hd .mb{display:flex}#hd.o{background:#211b24}#hd.o ul{top:82px;padding:25px 20px 30px;background:#211b24;border-top:1px solid #ffffff20;gap:12px;font-size:14px;box-shadow:0 20px 30px #100b1533}#hd.o #nv>li>a{display:inline-block}#hd.o .header-consult{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){#hd,#hd *{transition:none!important}}
 
 
